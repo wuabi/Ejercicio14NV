@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <title>Prestamos de Biblioteca</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1 id="titulo">Sistema de Biblioteca</h1>
+
+        <div class="formulario">
+
+            <div class="campo">
+                <label for="txtNombre">Nombre del Estudiante: </label>
+                <input type="text" id="txtNombre" placeholder="Ingrese el nombre del estudiante">
+            </div>
+
+            <div class="campo">
+                <label>Libro: </label>
+                <select id="txtLibro">
+                    <option value="">Seleccione el libro</option>
+                    <option value="Matematica">Matematica</option>
+                    <option value="Historia">Historia</option>
+                    <option value="Programacion">Programacion</option>
+                </select>
+            </div>
+
+            <div class="campo">
+                <label for="txtDias">Dias: </label>
+                <input type="number" id="txtDias" placeholder="Ingrese los dias">
+            </div>
+
+            <div class="campo">
+                <label for="txtMulta">Multa por dia: </label>
+                <input type="number" id="txtMulta" placeholder="Ingrese la multa por dia">
+            </div>
+
+            <div class="campo boton">
+                <button id="btnAgregar">Registrar</button>
+            </div>
+
+        </div>
+
+        <p id="mensaje" class="mensaje"></p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Lista de Prestamos</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Nombre</th>
+                    <th>Libro</th>
+                    <th>Dias</th>
+                    <th>Multa Total</th>
+                </tr>
+            </thead>
+
+            <tbody id="detallePrestamo"></tbody>
+        </table>
+
+    </div>
+
+    <div class="card resumen">
+
+        <p><strong>Total prestamos: </strong> <span id="lblTotalP">0</span></p>
+        <p><strong>Total multas: </strong> <span id="lblTotalM">0</span></p>
+        <p><strong>Libro mas solicitado: </strong> <span id="lblMas">0</span></p>
+
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
